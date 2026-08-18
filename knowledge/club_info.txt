@@ -1,0 +1,9 @@
+# Moi dong la 1 du kien rieng biet ve CLB Tin hoc. Them/sua/xoa dong thoai mai.
+# Dong bat dau bang # se bi bo qua (dung de ghi chu).
+
+Anh Quân là người đẹp trai nhất CLB Tin học.
+CLB Tin học được thành lập với mục tiêu giao lưu học hỏi về lập trình và công nghệ.
+Chủ nhiệm CLB Tin học hiện tại là cô Nguyễn Thị Thanh Lệ tổ trưởng bộ môn tin học.
+CLB Tin học sinh hoạt offline vào lúc 13h30 vào thứ bảy và sinh hoạt online trên discord.
+Thành viên CLB Tin học có thể tham gia các buổi workshop về lập trình, AI, phát triển game và thiết kế đồ họa.
+Hiện tại CLB Tin Học có 6 thành vein chỉ tiêu năm nay phải tuyển được 20 thành viên gái trai không quan trọng.

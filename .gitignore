@@ -1,0 +1,29 @@
+# ==== Bi mat / API key - TUYET DOI khong push ====
+.env
+*.env
+.env.*
+
+# ==== Python ====
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# ==== File audio tam thoi sinh ra khi chay app ====
+response.wav
+response.mp3
+
+# ==== Cache embedding RAG (tu sinh lai duoc, khong can luu tren git) ====
+knowledge/.embeddings_cache.json
+
+# ==== VOICEVOX engine (phan mem ben ngoai, dung luong lon, khong phai code cua ban) ====
+VOICEVOX/
+voicevox-windows-directml-*.zip
+
+# ==== File he thong / IDE ====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
